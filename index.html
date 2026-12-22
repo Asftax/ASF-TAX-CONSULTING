@@ -20,25 +20,25 @@ a{color:inherit}
 .btn.fill{background:var(--green);color:#10201a}
 .btn:hover{background:rgba(71,188,110,.18)}.btn.fill:hover{background:#5fd185}
 .btn:focus-visible,a:focus-visible{outline:3px solid var(--green);outline-offset:3px}
-.hero{background:var(--slate);color:#fff;text-align:center;padding:28px 0 12px;overflow:hidden}
+.hero{background:var(--slate);color:#fff;text-align:center;padding:20px 0 4px;overflow:hidden}
 .hero img{width:min(420px,80%);height:auto;display:block;margin:0 auto}
 .hero h1{text-wrap:balance;font-weight:400;font-size:clamp(28px,5vw,44px);line-height:1.15;margin:0 auto;max-width:18em}
-.hero .wrap.tagline{padding-top:46px;padding-bottom:50px}
+.hero .wrap.tagline{padding-top:30px;padding-bottom:30px}
 .tagline h1::after{content:"";display:block;width:52px;height:4px;margin:20px auto 0;background:var(--green);border-radius:2px}
 .hero .sub{text-wrap:balance;margin:0 auto 14px;max-width:36em;font-size:clamp(16px,2.4vw,19px)}
 .hero p{margin:0 auto;max-width:34em;color:#c4d2d5}
 .cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
-.skyline-wrap{margin-top:40px;border-bottom:2px solid var(--green)}
+.skyline-wrap{margin-top:16px;border-bottom:2px solid var(--green)}
 .belgrade{display:block;width:100%;max-width:1012px;height:auto;margin:0 auto;padding:0 10px}
 section{padding:64px 0}
 h2{font-weight:700;font-size:clamp(26px,4vw,34px);line-height:1.2;margin:0 0 28px}
-.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));border-top:1px solid var(--line)}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
 .services div{padding:24px 22px 24px 0;border-bottom:1px solid var(--line)}
 .services h3{margin:0 0 8px;font-size:20px;font-weight:700;line-height:1.25}
 .services h3::before{content:"";display:inline-block;width:5px;height:20px;background:var(--green);border-radius:2px;margin-right:10px;vertical-align:-3px}
-.services p,.why .wi{margin:0;color:var(--mute)}
+.services p,.about .ab,.why .wi{margin:0;color:var(--mute)}
 .why{background:var(--slate);color:#eef3f0}
-.why .wrap{max-width:760px}
+.why .wrap,.about .wrap{max-width:760px}
 .why h2::before{content:"";display:inline-block;width:5px;height:28px;margin-right:14px;background:var(--green);border-radius:2px;vertical-align:-2px}
 .why .wi{font-size:18px;color:#d3e0e3;position:relative;padding-left:20px;margin-top:18px}
 .why .wi::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:2px;background:var(--green)}
@@ -61,24 +61,24 @@ ol strong{display:block;font-weight:700}ol .st{color:var(--mute)}
 .contact .inline dt::after{content:": "}
 .contact .inline dd{color:#fff}
 footer{background:var(--slate);color:#9fb3b7;font-size:14px;padding:18px 0 22px;border-top:1px solid #33454b}
-.services p,.why .wi,ol .st{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
+.services p,.about .ab,.why .wi,ol .st{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
 .services p{font-size:16px}
-@media (min-width:900px){.services p,.why .wi,ol .st{hyphens:none;-webkit-hyphens:none;overflow-wrap:normal}}
+@media (min-width:900px){.services p,.about .ab,.why .wi,ol .st{hyphens:none;-webkit-hyphens:none;overflow-wrap:normal}}
 @media (min-width:900px){.services p{font-size:15px}}
-#usluge h2::after,#koraci h2::after,#kontakt h2::after{content:"";display:block;width:52px;height:4px;margin-top:14px;background:var(--green);border-radius:2px}
-#usluge h2,#koraci h2,#kontakt h2{margin-bottom:24px}
+#onama h2::after,#usluge h2::after,#koraci h2::after,#kontakt h2::after{content:"";display:block;width:52px;height:4px;margin-top:14px;background:var(--green);border-radius:2px}
+#onama h2,#usluge h2,#koraci h2,#kontakt h2{margin-bottom:24px}
 @media (min-width:900px){
 .why h2::before{display:none}
-#usluge h2,#koraci h2,#kontakt h2,.why h2{width:fit-content;margin-bottom:24px}
-#usluge h2::after,#koraci h2::after,#kontakt h2::after,.why h2::after{content:"";display:block;width:100%;height:3px;margin-top:12px;background:var(--green);border-radius:2px}
+#onama h2,#usluge h2,#koraci h2,#kontakt h2,.why h2{width:fit-content;margin-bottom:24px}
+#onama h2::after,#usluge h2::after,#koraci h2::after,#kontakt h2::after,.why h2::after{content:"";display:block;width:100%;height:3px;margin-top:12px;background:var(--green);border-radius:2px}
 }
 @media (max-width:899px){
 section{padding:44px 0}
 h2{text-align:center;margin-bottom:22px}
 .lead{text-align:center;margin:-6px auto 24px}
 .why .lead{text-align:center}
-#usluge h2::after,#koraci h2::after,#kontakt h2::after{margin:14px auto 0}
-.services p,.why .wi,ol .st{text-align:justify;hyphens:none;-webkit-hyphens:none;overflow-wrap:normal;font-size:16px;line-height:1.6}
+#onama h2::after,#usluge h2::after,#koraci h2::after,#kontakt h2::after{margin:14px auto 0}
+.services p,.about .ab,.why .wi,ol .st{text-align:justify;hyphens:none;-webkit-hyphens:none;overflow-wrap:normal;font-size:16px;line-height:1.6}
 .services div{padding-right:0}
 .why h2{margin-bottom:22px}
 .why h2::before{display:none}
@@ -108,6 +108,14 @@ form .btn{cursor:pointer;font:inherit;justify-self:start}
 .note{font-size:14px;color:var(--green);min-height:1.4em;margin:0}
 @media (max-width:899px){form .btn{justify-self:stretch}.cgrid{gap:32px}label{font-size:calc(14px*var(--fix,1))}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+.about{background:var(--soft)}
+#usluge .lead{font-size:16px}
+.services h3{text-wrap:balance}
+@media (max-width:899px){.services h3{font-size:17px;line-height:1.3}}
+.why .lead,#koraci .lead{font-size:16px;line-height:1.55}
+@media (max-width:899px){.why .lead,#koraci .lead{margin:-8px auto 10px}.why .wi:first-of-type{margin-top:10px}ol strong{font-size:17px;line-height:1.3;text-wrap:balance}#koraci .lead{margin-bottom:6px}}
+.lead{text-wrap:balance}
+.contact .lead{font-size:16px;line-height:1.55}
 </style>
 </head>
 <body>
@@ -152,6 +160,11 @@ form .btn{cursor:pointer;font:inherit;justify-self:start}
   <div class="wrap tagline"><h1>Pametna poreska rešenja za vaš biznis</h1></div>
 </div>
 
+<section class="about" id="onama"><div class="wrap">
+  <h2>O nama</h2>
+  <p class="ab">ASF Tax Consulting čine poreski savetnici sa 15 godina radnog iskustva u Poreskoj upravi, na operativnim i rukovodećim poslovima, upotpunjenog iskustvom u bankarskom sektoru. Poznavanje poreskog sistema iznutra i realnih tokova novca omogućava nam da klijentima obezbedimo jasna, zakonita rešenja i sigurnu podršku u svakoj fazi poslovanja.</p>
+</div></section>
+
 <section id="usluge"><div class="wrap">
   <h2>Naše usluge</h2>
   <p class="lead">Nudimo sveobuhvatna poreska i finansijska rešenja prilagođena specifičnim potrebama preduzetnika i kompanija.</p>
@@ -165,7 +178,7 @@ form .btn{cursor:pointer;font:inherit;justify-self:start}
 
 <section class="why"><div class="wrap">
   <h2>Zašto nas izabrati?</h2>
-  <p class="lead">Poreski propisi se stalno menjaju, a greške mogu biti skupe. Evo zašto nam klijenti veruju.</p>
+  <p class="lead">Poreski propisi se stalno menjaju, a greške mogu biti skupe. Evo zašto&nbsp;nam&nbsp;klijenti&nbsp;veruju.</p>
   <p class="wi"><strong>Individualni pristup:</strong> Ne verujemo u šablonska rešenja. Svakom klijentu i njegovom biznisu posvećujemo maksimalnu pažnju kako bismo razumeli specifične potrebe i izazove.</p>
   <p class="wi"><strong>Stručnost i iskustvo:</strong> Spajamo godine praktičnog iskustva i duboko poznavanje lokalnih poreskih zakona i procedura.</p>
   <p class="wi"><strong>Proaktivnost:</strong> Ne čekamo da se problem desi. Pratimo zakonske izmene i unapred vas obaveštavamo kako da prilagodite svoje poslovanje novim propisima.</p>
@@ -202,7 +215,7 @@ form .btn{cursor:pointer;font:inherit;justify-self:start}
 
 <script>
 (function(){
-var SEL=['.services p','.why .wi','ol .st'],LS=[-0.15,-0.1,-0.05,0,0.05,0.1,0.15],WS=[-0.8,-0.4,0],DF=[-4.5,-4,-3.5,-3,-2.5,-2,-1.5,-1.25,-1,-0.75,-0.5,-0.25,0,0.25,0.5,0.75,1],PADS=[],LIM=30,timer,ctx=document.createElement('canvas').getContext('2d');
+var SEL=['.services p,.about .ab','.why .wi','ol .st'],LS=[-0.15,-0.1,-0.05,0,0.05,0.1,0.15],WS=[-0.8,-0.4,0],DF=[-4.5,-4,-3.5,-3,-2.5,-2,-1.5,-1.25,-1,-0.75,-0.5,-0.25,0,0.25,0.5,0.75,1],PADS=[],LIM=30,timer,ctx=document.createElement('canvas').getContext('2d');
 for(var q=0;q<=36;q+=2)PADS.push(q);
 function prep(e){if(e._w)return;e._w=[];(function walk(n){[].slice.call(n.childNodes).forEach(function(c){if(c.nodeType===3){var fr=document.createDocumentFragment();c.nodeValue.split(/(\s+)/).forEach(function(p){if(!p)return;if(/^\s+$/.test(p)){fr.appendChild(document.createTextNode(' '));}else{var sp=document.createElement('span');sp.textContent=p;fr.appendChild(sp);e._w.push(sp);}});n.replaceChild(fr,c);}else if(c.nodeType===1){walk(c);}});})(e);}
 function mark(e){e._w.forEach(function(sp){var q=sp.parentNode.closest?sp.parentNode.closest('.s'):null;sp._b=(q&&e.contains(q)&&getComputedStyle(q).display==='block')?q:e;});}
@@ -237,6 +250,18 @@ els.forEach(function(e,i){var p=best[2][i];e.style.fontSize=best[1]+'px';setp(e,
 function later(){clearTimeout(timer);timer=setTimeout(tune,250);}
 window.addEventListener('resize',later);
 if(document.fonts&&document.fonts.ready){document.fonts.ready.then(tune);}else{window.addEventListener('load',tune);}
+})();
+</script>
+<script>
+(function(){var els=[].slice.call(document.querySelectorAll('ol strong'));if(!els.length)return;
+function ok(sz){els.forEach(function(e){e.style.fontSize=sz+'px';e.style.whiteSpace='nowrap';});var R=document.querySelector('ol').getBoundingClientRect().right;return els.every(function(e){return e.getBoundingClientRect().left+e.scrollWidth<=R+0.5;});}
+function fit(){try{els.forEach(function(e){e.style.fontSize='';e.style.whiteSpace='';e.style.textWrap='';});
+var max=parseFloat(getComputedStyle(els[0]).fontSize),min=14.5,z=max;
+while(z>min&&!ok(z))z-=0.5;
+if(ok(z))return;
+els.forEach(function(e){e.style.whiteSpace='normal';e.style.textWrap='wrap';e.style.fontSize='15.5px';});}catch(x){}}
+window.addEventListener('resize',function(){clearTimeout(fit._t);fit._t=setTimeout(fit,200);});
+if(document.fonts&&document.fonts.ready){document.fonts.ready.then(function(){setTimeout(fit,400);});}else{window.addEventListener('load',function(){setTimeout(fit,400);});}
 })();
 </script>
 </body>
